@@ -44,7 +44,7 @@ class DistributorStorageSharedPrefs extends DistributorStorage {
 
   @override
   FutureOr<void> set(String distributor) async {
-    final current = get();
+    final current = await get();
     if (current != distributor) {
       await SharedPreferencesAsync().remove(_ACK);
     }
