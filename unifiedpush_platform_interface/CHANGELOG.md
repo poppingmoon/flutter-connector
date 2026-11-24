@@ -1,3 +1,6 @@
+## 4.1.0
+* Add Linux Option `shouldWriteService` to disable generation of the D-Bus activated service file
+
 ## 4.0.0
 * Make all functions of the interface abstract;
 * Use setLinuxOptions instead of many functions;
