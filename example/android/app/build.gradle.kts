@@ -7,7 +7,7 @@ plugins {
 
 configure<ApplicationExtension> {
     namespace = "org.unifiedpush.flutter.example"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = 37 // flutter.compileSdkVersion
 
     defaultConfig {
         applicationId = "org.unifiedpush.flutter.example"
