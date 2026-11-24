@@ -171,7 +171,7 @@ class UnifiedPushLinux extends UnifiedPushPlatform {
       _setDistributor(distrib);
     }
 
-    if(_shouldWriteService == true) {
+    if (_shouldWriteService == true) {
       _writeDBusService();
     }
 
@@ -243,7 +243,7 @@ class UnifiedPushLinux extends UnifiedPushPlatform {
   @override
   void setLinuxOptions(LinuxOptions options) {
     if (options.background) {
-      WindowManager.instance.hide();
+      WindowManager.instance.getCurrent()?.hide();
     }
     assert(options.dbusName.split(".").length >= 3,
         "The DBus name should be a fully-qualified name (e.g. com.example.App)");

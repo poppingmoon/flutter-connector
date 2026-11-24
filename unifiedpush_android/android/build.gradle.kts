@@ -43,7 +43,7 @@ kotlin {
 }
 
 dependencies {
-    api("org.unifiedpush.android:connector:3.3.5")
+    api("org.unifiedpush.android:connector:3.3.6")
     // stick with 2.6.1 for now,
     // 2.7.x minSdk=19
     implementation("androidx.lifecycle:lifecycle-runtime-ktx:2.6.1")

@@ -75,10 +75,10 @@ abstract class UPNotificationUtils {
       android: androidPlatformChannelSpecifics,
     );
     await _flutterLocalNotificationsPlugin.show(
-      DateTime.now().microsecondsSinceEpoch % 100000000,
-      title,
-      body,
-      platformChannelSpecifics,
+      id: DateTime.now().microsecondsSinceEpoch % 100000000,
+      title: title,
+      body: body,
+      notificationDetails: platformChannelSpecifics,
       payload: 'No_Sound',
     );
     return true;
@@ -96,7 +96,7 @@ abstract class UPNotificationUtils {
         );
     _notificationInitialized =
         await _flutterLocalNotificationsPlugin.initialize(
-          initializationSettings,
+          settings: initializationSettings,
         ) ??
         false;
   }
