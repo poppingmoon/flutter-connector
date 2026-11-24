@@ -1,3 +1,6 @@
+## 6.2.1
+* Add missing platform in pubspec
+
 ## 6.2.0
 * Support Linux by default!
     * To support linux, add LinuxOptions during initialization
