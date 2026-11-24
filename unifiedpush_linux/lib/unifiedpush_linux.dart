@@ -53,6 +53,7 @@ class UnifiedPushLinux extends UnifiedPushPlatform {
   OrgUnifiedpushDistributor2? _distributor;
   OrgUnifiedpushConnector2? _connector;
   String? _dbusName;
+  bool? _shouldWriteService;
   UnifiedPushStorage? _storage;
   bool _background = false;
   void Function(FailedReason reason, String instance)? onRegistrationFailed;
@@ -169,7 +170,11 @@ class UnifiedPushLinux extends UnifiedPushPlatform {
     if (distrib != null) {
       _setDistributor(distrib);
     }
-    _writeDBusService();
+
+    if(_shouldWriteService == true) {
+      _writeDBusService();
+    }
+
     return connector.initializeCallback(
         onNewEndpoint: onNewEndpoint,
         onUnregistered: onUnregistered,
@@ -243,6 +248,7 @@ class UnifiedPushLinux extends UnifiedPushPlatform {
     assert(options.dbusName.split(".").length >= 3,
         "The DBus name should be a fully-qualified name (e.g. com.example.App)");
     _dbusName = options.dbusName;
+    _shouldWriteService = options.shouldWriteService;
     _storage = options.storage;
     _background = options.background;
   }

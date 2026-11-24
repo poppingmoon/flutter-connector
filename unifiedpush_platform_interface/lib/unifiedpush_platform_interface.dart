@@ -16,10 +16,15 @@ class LinuxOptions {
   /// is replaced by another instance (which should be in the foreground).
   /// This allow having a minimal code for background processing.
   final bool background;
+  /// Automatically write D-BUS service to ~/.local/share/dbus-1/services
+  /// This is usually wanted, but may be helpful to disable
+  /// for certain packaging formats.
+  final bool shouldWriteService;
   LinuxOptions(
       {required this.dbusName,
       required this.storage,
-      required this.background});
+      required this.background,
+      this.shouldWriteService = true});
 }
 
 /// The interface that implementations of unifiedpush must implement.
