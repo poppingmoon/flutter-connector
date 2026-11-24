@@ -1,3 +1,7 @@
+## 3.4.2
+* Free service memory after 5 secs without a push event
+* Fix missing unregistration when saving a new distributor
+
 ## 3.4.1
 * Fix event reception when plugins are reinitialized
 
