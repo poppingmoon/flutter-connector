@@ -1,6 +1,6 @@
 name: unifiedpush_storage_shared_preferences
 description: UnifiedPush Storage using Shared Preferences
-version: 1.0.0
+version: 1.0.1
 homepage: "https://unifiedpush.org/developers/flutter"
 documentation: "https://unifiedpush.org/developers/flutter"
 repository: https://codeberg.org/UnifiedPush/flutter-connector/src/branch/main/unifiedpush_storage_shared_preferences

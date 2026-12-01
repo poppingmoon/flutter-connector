@@ -1,3 +1,11 @@
+## 3.5.1
+* Free service memory after 5 secs without a push event
+* Fix missing unregistration when saving a new distributor
+
+## 3.5.0
+* Supports Built-in Kotlin
+* Upgrade android-connector to 3.3.5
+
 ## 3.4.1
 * Fix event reception when plugins are reinitialized
 

@@ -1,3 +1,7 @@
+## 1.1.0
+* Add option `shouldWriteService` to disable generation of the D-Bus activated service file
+* Bump dependencies
+
 ## 1.0.1
 * Catch DBus exceptions
 
