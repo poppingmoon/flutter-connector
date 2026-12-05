@@ -15,7 +15,7 @@ dependencies:
   http: ^1.1.0
   flutter_easyloading: ^4.0.2
   flutter_local_notifications: ^23.0.4 # Last version to work with Flutter 3.10
-  unifiedpush: ^6.2.0
+  unifiedpush: 6.2.1
   unifiedpush_ui: ^0.2.0
   unifiedpush_linux: ^1.0.0
   unifiedpush_storage_shared_preferences: ^1.0.0
